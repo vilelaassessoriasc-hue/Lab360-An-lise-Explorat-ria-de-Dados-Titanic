@@ -1,0 +1,59 @@
+==============================================================
+     INSIGHTS - ANALISE EXPLORATORIA TITANIC                 
+  Autor : Marcos Henrique Vilela | Vilela ATM DEV            
+  GitHub: github.com/vilelaassessoriasc-hue                  
+  Curso : Introducao ao Data Science - SENAI/SC LAB365       
+  Ano   : 2026                                               
+==============================================================
+
+DATASET
+  Total de passageiros analisados : 891
+  Total de sobreviventes          : 342 (38.4%)
+  Total de nao-sobreviventes      : 549 (61.6%)
+
+INSIGHT 1 - GENERO E O FATOR MAIS DETERMINANTE
+  Taxa de sobrevivencia feminina  : 74.2%
+  Taxa de sobrevivencia masculina : 18.9%
+  Razao: politica historica 'mulheres e criancas primeiro'.
+  Mulheres tiveram 3.9x mais chances de sobreviver.
+
+INSIGHT 2 - CLASSE SOCIAL IMPACTOU DIRETAMENTE AS CHANCES
+  1a Classe : 63.0% de sobrevivencia
+  2a Classe : 47.3% de sobrevivencia
+  3a Classe : 24.2% de sobrevivencia
+  Passageiros da 1a classe tinham acesso prioritario aos botes.
+
+INSIGHT 3 - CRIANCAS TIVERAM PRIORIDADE DE EVACUACAO
+  Taxa de sobrevivencia (0-12 anos) : 57.4%
+  Taxa de sobrevivencia (60+ anos)  : 26.9%
+  Criancas foram priorizadas, confirmando relatos historicos.
+
+INSIGHT 4 - TARIFA COMO PROXY DE STATUS SOCIAL
+  Correlacao (Fare x Survived) : 0.257
+  Passageiros com tarifas mais altas sobreviveram mais,
+  pois ocupavam classes superiores e tinham melhor acesso aos botes.
+
+INSIGHT 5 - CABINE REGISTRADA INDICA PRIVILEGIO
+  Correlacao (Cabin_Disponivel x Survived) : 0.317
+  Maior correlacao individual com sobrevivencia no dataset.
+  Passageiros sem cabine (3a classe) ficavam nos conveses inferiores.
+
+INSIGHT 6 - PORTO DE EMBARQUE REFLETE COMPOSICAO DE CLASSE
+  Cherbourg (C)   : 55.4% de sobrevivencia
+  Southampton (S) : 33.7% de sobrevivencia
+  Queenstown (Q)  : 39.0% de sobrevivencia
+  Cherbourg embarcou mais passageiros de 1a classe.
+
+INSIGHT 7 - INTERSECCAO: GENERO + CLASSE AMPLIFICA DESIGUALDADE
+  Mulheres da 1a classe: proxima de 100% de sobrevivencia.
+  Homens da 3a classe: menor taxa entre todos os grupos.
+  A hierarquia social definiu quem teve acesso aos meios de salvamento.
+
+CONCLUSAO
+  A sobrevivencia no Titanic nao foi aleatoria. Genero, classe social
+  e localizacao da cabine foram fatores decisivos, revelando como
+  hierarquias sociais influenciaram diretamente as chances de cada um.
+
+==============================================================
+  [ Vilela ATM DEV ] github.com/vilelaassessoriasc-hue       
+==============================================================
